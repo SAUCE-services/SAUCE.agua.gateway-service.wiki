@@ -1,5 +1,13 @@
 # Issues Cerrados
 
+## #13: Update README.md
+**Creado:** 2025-01-26T14:59:38+00:00
+**Cerrado:** 2025-01-26T14:59:44+00:00
+
+Sin descripción
+
+---
+
 ## #12: feat(ci): enhance GitHub Pages workflow with wiki generation
 **Creado:** 2025-01-26T11:20:38+00:00
 **Cerrado:** 2025-01-26T11:20:56+00:00
