@@ -1,4 +1,4 @@
-# 📋 Wiki del Proyecto Eterea Gateway Service
+# 📋 Wiki del Proyecto SAUCE.agua Gateway Service
 
 Esta wiki sirve como un portal de acceso rápido a los recursos más importantes del proyecto.
 
